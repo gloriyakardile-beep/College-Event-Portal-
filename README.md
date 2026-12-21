@@ -24,6 +24,10 @@ and manage college events.
 The project follows an iterative Agile
 development approach using small sprints.
 
+##Branching Strategy
+main: stable code
+feature branches: individual features
+
 ## Team Members
 1. Scrum Master
 2. Frontend Developer
